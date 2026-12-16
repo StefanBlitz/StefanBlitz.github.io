@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Task Manager: aplicație web pentru managementul proiectelor</title>
+    <meta name="description"
+        content="Task Manager este o aplicație web pentru organizarea proiectelor și a task-urilor în echipă, realizată cu Node.js, Express și PostgreSQL.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <strong>Task Manager</strong>
+        <nav aria-label="Navigare principală">
+            <a href="#despre">Despre</a>
+            <a href="#functionalitati">Funcționalități</a>
+            <a href="#tehnologii">Tehnologii</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Task Manager</h1>
+            <p>Aplicație web pentru organizarea proiectelor și a task-urilor în echipă.</p>
+        </section>
+
+        <section id="despre" class="section">
+            <h2>Despre proiect</h2>
+            <p>Task Manager este un proiect realizat pentru disciplina Dezvoltarea aplicațiilor web. Utilizatorii își
+                creează un cont, organizează munca pe proiecte, adaugă task-uri cu prioritate și termen limită, le
+                atribuie colegilor și urmăresc cum avansează.</p>
+            <img src="img/slide1.jpg" alt="Echipă care își planifică proiectul la birou" width="1200" height="600">
+        </section>
+
+        <section id="functionalitati" class="section">
+            <h2>Funcționalități</h2>
+            <div class="grid">
+                <article class="card">
+                    <h3>Conturi și roluri</h3>
+                    <p>Înregistrare și autentificare cu parole criptate, roluri de utilizator și administrator.</p>
+                </article>
+                <article class="card">
+                    <h3>Proiecte și echipe</h3>
+                    <p>Proiecte cu membri; fiecare utilizator vede doar proiectele din care face parte.</p>
+                </article>
+                <article class="card">
+                    <h3>Task-uri</h3>
+                    <p>Prioritate, termen limită, responsabil și status: de făcut, în lucru, finalizat.</p>
+                </article>
+                <article class="card">
+                    <h3>Comentarii și fișiere</h3>
+                    <p>Discuții pe fiecare task și atașamente PDF, JPG sau PNG, verificate la încărcare.</p>
+                </article>
+                <article class="card">
+                    <h3>Abonamente</h3>
+                    <p>Planurile Free și Pro, cu plata prin Stripe în modul de test.</p>
+                </article>
+                <article class="card">
+                    <h3>Securitate</h3>
+                    <p>Protecție CSRF, XSS și SQL injection, reCAPTCHA, limitarea cererilor și jurnal de activitate.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="tehnologii" class="section">
+            <h2>Tehnologii folosite</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Componentă</th>
+                            <th>Tehnologie</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Server</td>
+                            <td>Node.js și Express</td>
+                        </tr>
+                        <tr>
+                            <td>Bază de date</td>
+                            <td>PostgreSQL</td>
+                        </tr>
+                        <tr>
+                            <td>Pagini</td>
+                            <td>EJS, HTML și CSS responsive</td>
+                        </tr>
+                        <tr>
+                            <td>Plăți</td>
+                            <td>Stripe Checkout și webhook-uri</td>
+                        </tr>
+                        <tr>
+                            <td>Teste</td>
+                            <td>Jest și GitHub Actions</td>
+                        </tr>
+                        <tr>
+                            <td>Arhitectură</td>
+                            <td>MVC, Repository și Service</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>Documentație utilă: <a href="https://expressjs.com/">Express</a>, <a
+                    href="https://www.postgresql.org/docs/">PostgreSQL</a>, <a
+                    href="https://docs.stripe.com/">Stripe</a>.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Oiste Vlad · Proiect la Dezvoltarea aplicațiilor web</p>
+    </footer>
+</body>
+
+</html>
